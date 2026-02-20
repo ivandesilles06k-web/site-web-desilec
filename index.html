@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Desilec - Électricité générale</title>
+
+    <!-- Deux polices -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="neon-wrapper"></div>
+
+
+    <div class="container">
+        <h1>DESILEC</h1>
+        <h2>Électricité générale</h2>
+
+<p class="seo-text">
+Électricien professionnel intervenant à Nice, Antibes, Cannes et dans l’ensemble des Alpes-Maritimes (06).
+Spécialisé en installation électrique, rénovation, mise aux normes, dépannage urgent et climatisation.
+Intervention rapide et prestations réalisées avec sérieux et professionnalisme.
+</p>
+
+
+        <p>
+            Rénovation électrique, climatisation, mise aux normes de sécurité
+            et bien plus encore...
+        </p>
+
+        <div class="contact">
+            <h2>Contact</h2>
+            <a href="tel:+33613064202" class="btn-call">📞 06 13 06 42 02</a>
+            <p id="distance">Calcul du temps en cours...</p>
+        </div>
+    </div>
+
+    <section class="why">
+    <h2>Pourquoi nous choisir</h2>
+
+    <div class="why-boxes">
+        <div class="why-card">
+            <h3>Entreprise expérimentée</h3>
+            <p>Plus de 20 ans d'expérience</p>
+        </div>
+
+        <div class="why-card">
+            <h3>Diversité des missions</h3>
+            <p>Intervention sur de nombreux types de projets électriques</p>
+        </div>
+
+        <div class="why-card">
+            <h3>Réputation solide</h3>
+            <p>Travail sérieux et local de confiance</p>
+        </div>
+
+        <div class="why-card">
+            <h3>Rapidité</h3>
+            <p>Réponse rapide et intervention efficace</p>
+        </div>
+    </div>
+
+<section class="interventions">
+    <h2>Nos interventions</h2>
+
+    <div class="intervention-boxes">
+
+        <div class="intervention-card">
+            <h3>Installation électrique neuve</h3>
+        </div>
+
+        <div class="intervention-card">
+            <h3>Maintenance et dépannage</h3>
+        </div>
+
+        <div class="intervention-card">
+            <h3>Rénovation et modernisation</h3>
+        </div>
+
+        <div class="intervention-card">
+            <h3>Installation spécifique</h3>
+        </div>
+
+        <div class="intervention-card">
+            <h3>Sécurité et conformité</h3>
+        </div>
+
+        <div class="intervention-card">
+            <h3>Climatisation</h3>
+        </div>
+
+    </div>
+
+
+
+<section class="zone">
+    <h2>Zone d’intervention (06)</h2>
+
+    <div class="zone-boxes">
+
+        <div class="zone-card"><h3>Nice</h3></div>
+        <div class="zone-card"><h3>Antibes</h3></div>
+        <div class="zone-card"><h3>Cannes</h3></div>
+        <div class="zone-card"><h3>Cagnes-sur-Mer</h3></div>
+        <div class="zone-card"><h3>Grasse</h3></div>
+        <div class="zone-card"><h3>Le Cannet</h3></div>
+        <div class="zone-card"><h3>Mougins</h3></div>
+        <div class="zone-card"><h3>Vence</h3></div>
+        <div class="zone-card"><h3>Villeneuve-Loubet</h3></div>
+        <div class="zone-card"><h3>Valbonne</h3></div>
+        <div class="zone-card"><h3>Biot</h3></div>
+        <div class="zone-card"><h3>Peymeinade</h3></div>
+        <div class="zone-card"><h3>La Colle-sur-Loup</h3></div>
+        <div class="zone-card"><h3>Tourrettes-sur-Loup</h3></div>
+        <div class="zone-card"><h3>Saint-Jeannet</h3></div>
+        <div class="zone-card"><h3>Saint-Laurent-du-Var</h3></div>
+        <div class="zone-card"><h3>Roquefort-les-Pins</h3></div>
+        <div class="zone-card"><h3>Gattières</h3></div>
+        <div class="zone-card"><h3>Carros</h3></div>
+        <div class="zone-card"><h3>Mont-Sauron</h3></div>
+
+
+    </div>
+</section>
+
+
+
+
+    <script>
+        const entrepriseLat = 48.8566; 
+        const entrepriseLon = 2.3522;  
+
+        function getDistance(lat1, lon1, lat2, lon2) {
+            const R = 6371;
+            const dLat = (lat2-lat1) * Math.PI / 180;
+            const dLon = (lon2-lon1) * Math.PI / 180;
+            const a =
+                Math.sin(dLat/2) * Math.sin(dLat/2) +
+                Math.cos(lat1 * Math.PI / 180) *
+                Math.cos(lat2 * Math.PI / 180) *
+                Math.sin(dLon/2) * Math.sin(dLon/2);
+            const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1-a));
+            return R * c;
+        }
+
+        if (navigator.geolocation) {
+            navigator.geolocation.getCurrentPosition(function(position) {
+                const userLat = position.coords.latitude;
+                const userLon = position.coords.longitude;
+
+                const distance = getDistance(userLat, userLon, entrepriseLat, entrepriseLon);
+                const vitesseMoyenne = 50;
+                const temps = Math.round((distance / vitesseMoyenne) * 60);
+
+                document.getElementById("distance").innerText =
+                    "Desilec à environ " + temps + " minutes de chez vous";
+            });
+        } else {
+            document.getElementById("distance").innerText =
+                "Impossible de calculer la distance.";
+        }
+
+;
+
+
+function showService(serviceId) {
+    document.getElementById("menu").style.display = "none";
+    document.getElementById(serviceId).style.display = "block";
+}
+
+function goBack() {
+    document.querySelectorAll(".service-page").forEach(page => {
+        page.style.display = "none";
+    });
+
+    document.getElementById("menu").style.display = "flex";
+}
+const elements = document.querySelectorAll("section");
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+        }
+    });
+});
+
+elements.forEach(el => {
+    el.classList.add("fade-in");
+    observer.observe(el);
+});
+
+    </script>
+
+<section class="social">
+    <h2>Suivez-nous</h2>
+    <div class="social-links">
+        <a href="https://www.facebook.com/share/1FXMRZw9Ds/" target="_blank" class="social-btn facebook">
+            Facebook
+        </a>
+    </div>
+</section>
+
+
+
+<footer class="creator">
+    <p>
+        Site web created by Ivan Desilles |
+        📞 07 49 79 42 09 |
+     <a href="mailto:ivandesilles@gmail.com">ivandesilles@gmail.com</a>
+    </p>
+</footer>
+
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+

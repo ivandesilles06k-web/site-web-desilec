@@ -1,0 +1,526 @@
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    color: white;
+    position: relative;
+
+    background:
+        linear-gradient(135deg, #0f2027, #203a43, #2c5364),
+        url("logo-removebg-preview (1).png");
+
+    background-repeat: no-repeat;
+    background-position: center center; /* LOGO CENTRÉ */
+    background-size: cover, 50vw auto;
+    background-attachment: fixed;
+}
+
+
+
+
+.container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+/* ===== TITRE PRINCIPAL ===== */
+h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 110px;
+    letter-spacing: 6px;
+    margin: 0;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ===== SOUS TITRE ===== */
+h2 {
+    font-size: 34px;
+    font-weight: 600;
+    margin-top: 10px;
+    opacity: 0.95;
+}
+
+/* ===== PARAGRAPHE ===== */
+p {
+    font-size: 20px;
+    max-width: 650px;
+    margin-top: 25px;
+    line-height: 1.7;
+    opacity: 0.85;
+}
+
+/* ===== BOUTON TELEPHONE ===== */
+.btn-call {
+    margin-top: 50px;
+    padding: 18px 45px;
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    box-shadow: 0 10px 30px rgba(0, 114, 255, 0.4);
+    transition: 0.3s ease;
+}
+
+.btn-call:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 114, 255, 0.6);
+}
+
+/* ===== TEMPS DISTANCE ===== */
+#distance {
+    margin-top: 35px;
+    font-size: 18px;
+    opacity: 0.75;
+}
+
+/* ===== EFFET HOVER SUR LES TEXTES ===== */
+h1, h2, p {
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+h1:hover {
+    filter: brightness(1.3);
+}
+
+h2:hover {
+    color: #00c6ff;
+}
+
+p:hover {
+    color: #e0f7ff;
+}
+
+/* ===== EFFET LUMIERE BAS DROITE ===== */
+body::before {
+    content: "";
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle at bottom right,
+        rgba(0,198,255,0.25) 0%,
+        rgba(0,198,255,0.15) 30%,
+        rgba(0,198,255,0.05) 55%,
+        transparent 75%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* ===== SECTION WHY ===== */
+.why {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.why h2 {
+    font-size: 40px;
+    margin-bottom: 60px;
+    transition: 0.3s;
+}
+
+.why h2:hover {
+    color: #00c6ff;
+    text-shadow: 0 0 15px #00c6ff;
+}
+
+.why-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.why-card {
+    width: 300px;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(0,198,255,0.3);
+    transition: 0.4s ease;
+}
+
+.why-card:hover {
+    border: 1px solid #00c6ff;
+    box-shadow:
+        0 0 10px #00c6ff,
+        0 0 20px #00c6ff,
+        0 0 40px rgba(0,198,255,0.6);
+    transform: translateY(-10px);
+}
+
+.why-card h3 {
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.why-card p {
+    opacity: 0.8;
+    transition: 0.3s;
+}
+
+.why-card:hover h3 {
+    color: #00c6ff;
+    text-shadow: 0 0 10px #00c6ff;
+}
+
+.why-card:hover p {
+    color: #b8ecff;
+}
+
+/* ===== INTERVENTIONS ===== */
+.interventions {
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.interventions h2 {
+    font-size: 40px;
+    margin-bottom: 60px;
+    transition: 0.3s;
+}
+
+.interventions h2:hover {
+    color: #00c6ff;
+    text-shadow: 0 0 15px #00c6ff;
+}
+
+.intervention-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.intervention-card {
+    width: 300px;
+    padding: 35px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(0,198,255,0.3);
+    transition: 0.4s ease;
+}
+
+.intervention-card:hover {
+    border: 1px solid #00c6ff;
+    box-shadow:
+        0 0 10px #00c6ff,
+        0 0 20px #00c6ff,
+        0 0 40px rgba(0,198,255,0.6);
+    transform: translateY(-10px);
+    background: rgba(0,198,255,0.05);
+}
+
+.intervention-card h3 {
+    transition: 0.3s;
+}
+
+.intervention-card:hover h3 {
+    color: #00c6ff;
+    text-shadow: 0 0 10px #00c6ff;
+}
+
+/* ===== ZONE ===== */
+.zone {
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.zone h2 {
+    font-size: 40px;
+    margin-bottom: 60px;
+    transition: 0.3s;
+}
+
+.zone h2:hover {
+    color: #00c6ff;
+    text-shadow: 0 0 15px #00c6ff;
+}
+
+.zone-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.zone-card {
+    width: 250px;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(0,198,255,0.3);
+    transition: 0.4s ease;
+}
+
+.zone-card:hover {
+    border: 1px solid #00c6ff;
+    box-shadow:
+        0 0 10px #00c6ff,
+        0 0 20px #00c6ff,
+        0 0 40px rgba(0,198,255,0.6);
+    transform: translateY(-10px);
+    background: rgba(0,198,255,0.05);
+}
+
+.zone-card h3 {
+    transition: 0.3s;
+}
+
+.zone-card:hover h3 {
+    color: #00c6ff;
+    text-shadow: 0 0 10px #00c6ff;
+}
+
+/* ===== SEO ===== */
+.seo-text {
+    font-size: 16px;
+    opacity: 0.6;
+    max-width: 700px;
+    margin-top: 15px;
+}
+
+/* ===== URGENCE ===== */
+.urgence {
+    padding: 60px 20px;
+    text-align: center;
+    background: rgba(255,0,0,0.05);
+    border-top: 1px solid rgba(255,0,0,0.3);
+    border-bottom: 1px solid rgba(255,0,0,0.3);
+}
+
+.urgence h2 {
+    color: #ff4d4d;
+    text-shadow: 0 0 15px rgba(255,0,0,0.5);
+}
+
+.urgence-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 35px;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #ff0000, #cc0000);
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.urgence-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px red;
+}
+
+/* ===== AVIS ===== */
+.avis {
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.avis-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.avis-card {
+    width: 300px;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(0,198,255,0.3);
+    transition: 0.4s ease;
+}
+
+.avis-card:hover {
+    border: 1px solid #00c6ff;
+    box-shadow:
+        0 0 10px #00c6ff,
+        0 0 20px #00c6ff;
+    transform: translateY(-10px);
+}
+
+/* ===== ANIMATIONS ===== */
+.fade-in {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.map {
+    padding: 120px 20px;
+    text-align: center;
+}
+
+html, body {
+    overflow-x: hidden;
+}
+
+body {
+    position: relative;
+}
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    color: white;
+    position: relative;
+
+    background:
+        linear-gradient(135deg, #0f2027, #203a43, #2c5364),
+        url("logo-removebg-preview (1).png");
+
+    background-repeat: no-repeat;
+    background-position: right bottom;
+   background-size: cover, 80vw auto;
+    background-attachment: fixed;
+}
+
+
+body::after {
+    content: "";
+    position: fixed; /* fixe l'image même au scroll */
+    bottom: 0;
+     right: -150px;
+    width: 1200px; /* taille large, tu peux ajuster */
+    height: 1200px; /* taille large, tu peux ajuster */
+    background: url("logo-removebg-preview (1).png") no-repeat bottom right;
+    background-size: contain; /* adapte l'image sans la couper */
+    opacity: 0.1; /* transparence, ajuste selon ton goût */
+    pointer-events: none; /* pour que l'image ne gêne pas les clics */
+    z-index: 0; /* derrière le contenu */
+}
+
+
+
+ /* ===== RESEAUX SOCIAUX ===== */
+.social {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.social h2 {
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.social-btn {
+    padding: 18px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s ease;
+    font-size: 20px;
+}
+
+/* Facebook */
+.facebook {
+    background: #1877f2;
+    color: white;
+}
+
+.facebook:hover {
+    background: #0d5ddf;
+    box-shadow: 0 0 20px #1877f2;
+    transform: translateY(-5px);
+}
+
+
+/* ===== SIGNATURE CREATEUR ===== */
+.creator {
+    text-align: center;
+    padding: 25px 10px;
+    font-size: 13px;
+    opacity: 0.5;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.creator a {
+    color: #00c6ff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.creator a:hover {
+    color: white;
+    text-shadow: 0 0 8px #00c6ff;
+}
+
+
+
+
+
+/* Effet néon sur toute la page scrollable */
+.neon-wrapper {
+    position: absolute; /* suit le contenu */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; /* ne bloque pas les clics */
+    z-index: -1; /* derrière le contenu */
+    background: linear-gradient(
+        45deg,
+        #00c6ff,
+        #0072ff,
+        #00ffcc,
+        #ff00cc,
+        #00c6ff
+    );
+    background-size: 400% 400%;
+    animation: neonMove 20s linear infinite;
+    opacity: 0.15; /* ajuste la luminosité */
+}
+
+@keyframes neonMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+.neon-wrapper {
+    box-shadow: 0 0 150px 50px rgba(0,198,255,0.2),
+                0 0 300px 100px rgba(255,0,255,0.1);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
